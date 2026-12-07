@@ -1,0 +1,25 @@
+# Reality configuration
+# Values can be overridden via `.env`; secrets stay in `.env`.
+
+sync:
+  interval_secs: 300
+
+ip:
+  timeout_secs: 10
+
+provider:
+  # type: cloudflare
+  # Secrets can be kept out of YAML via `REALITY_CLOUDFLARE_API_TOKEN` / `REALITY_CLOUDFLARE_BASE_URL` in `.env`.
+  # api_token: ""
+  # base_url: "https://api.cloudflare.com/client/v4"
+  #
+  # Placeholder provider:
+  # type: godaddy
+
+records:
+  # # Additional record example (`types`: A / AAAA; `proxied` defaults to false; `ttl`: auto or seconds).
+  # - zone_id: "<zone-id>"
+  #   name: ddns.example.com
+  #   types: [A, AAAA]
+  #   proxied: false
+  #   ttl: auto
